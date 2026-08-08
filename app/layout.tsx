@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import TopBanner from "@/components/top-banner";
 import Header from "@/components/header";
 import Footer from "@/components/footer";
@@ -184,6 +185,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <ScrollToTop />
+        <SpeedInsights />
       </body>
     </html>
   );
